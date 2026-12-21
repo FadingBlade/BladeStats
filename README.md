@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**FADING BLADE · SOFTWARE**
+**FADINGBLADE · SOFTWARE**
 
 [Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeStats) · [Report an issue](https://github.com/FadingBlade/BladeStats/issues)
 
@@ -56,7 +56,7 @@ stats                  show all commands
 
 <div align="center">
 
-**FADING BLADE · SOFTWARE**
+**FADINGBLADE · SOFTWARE**
 
 [Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
@@ -66,7 +66,7 @@ stats                  show all commands
 
 <div align="center">
 
-**FADING BLADE · SOFTWARE**
+**FADINGBLADE · SOFTWARE**
 
 [Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
