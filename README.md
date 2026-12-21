@@ -10,7 +10,7 @@
 
 ---
 
-A cross-platform terminal system monitor for CPU, memory, storage, and network activity.
+AA cross-platform terminal system monitor for CPU, memory, storage, and network activity.
 
 ---
 
@@ -45,6 +45,8 @@ stats                  show all commands
 **Windows:** Delete `%USERPROFILE%\.BladeStats` and remove it from PATH in System Settings.
 
 (Or just run `stats uninstall`)
+
+---
 
 ---
 
