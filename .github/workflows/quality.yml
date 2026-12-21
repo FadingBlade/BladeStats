@@ -17,6 +17,8 @@ jobs:
           python-version: "3.12"
       - name: Compile Python source
         run: python -m py_compile BladeStats.py
+      - name: Smoke-test CLI help
+        run: python BladeStats.py help
       - name: Check Linux installer syntax
         run: bash -n install.sh
 
