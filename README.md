@@ -1,4 +1,4 @@
-# Blade Stats
+# BladeStats
 
 <div align="center">
 
@@ -10,9 +10,7 @@
 
 ---
 
-AA cross-platform terminal system monitor for CPU, memory, storage, and network activity.
-
----
+A cross-platform terminal system monitor for CPU, memory, storage, and network activity.
 
 ## Commands
 ```
@@ -54,10 +52,12 @@ stats                  show all commands
 
 ---
 
+---
+
 <div align="center">
 
-**A Fading Blade project**
+**FADING BLADE · SOFTWARE**
 
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
