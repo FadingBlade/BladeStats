@@ -1,4 +1,4 @@
-# BladeStats
+# Blade Stats
 
 <div align="center">
 
@@ -10,17 +10,7 @@
 
 ---
 
-Local terminal system monitor.
-## Install
-**Linux / macOS:**
-```sh
-curl -fsSL https://raw.githubusercontent.com/FadingBlade/BladeStats/main/install.sh | sh
-```
-**Windows PowerShell:**
-```powershell
-irm https://raw.githubusercontent.com/FadingBlade/BladeStats/main/install.ps1 | iex
-```
-The installer detects your OS and installs Python and psutil if needed and adds the `stats` command to your PATH.
+A cross-platform terminal system monitor for CPU, memory, storage, and network activity.
 
 ---
 
@@ -56,17 +46,9 @@ stats                  show all commands
 
 (Or just run `stats uninstall`)
 
-
 ---
 
-<div align="center">
-
-**A Fading Blade project**
-
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
-
-</div>
-
+---
 
 ---
 
