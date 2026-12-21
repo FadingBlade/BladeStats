@@ -1,4 +1,15 @@
 # BladeStats
+
+<div align="center">
+
+**FADING BLADE · SOFTWARE**
+
+[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeStats) · [Report an issue](https://github.com/FadingBlade/BladeStats/issues)
+
+</div>
+
+---
+
 Local terminal system monitor.
 ## Install
 **Linux / macOS:**
@@ -44,3 +55,14 @@ stats                  show all commands
 **Windows:** Delete `%USERPROFILE%\.BladeStats` and remove it from PATH in System Settings.
 
 (Or just run `stats uninstall`)
+
+
+---
+
+<div align="center">
+
+**A Fading Blade project**
+
+[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+
+</div>
