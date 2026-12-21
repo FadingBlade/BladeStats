@@ -10,16 +10,6 @@
 
 ---
 
-<div align="center">
-
-**FADING BLADE · SOFTWARE**
-
-[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeStats) · [Report an issue](https://github.com/FadingBlade/BladeStats/issues)
-
-</div>
-
----
-
 Local terminal system monitor.
 ## Install
 **Linux / macOS:**
